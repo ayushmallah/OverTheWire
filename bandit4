@@ -1,0 +1,11 @@
+ssh bandit4@bandit.labs.overthewire.org -p 2220 
+
+ls
+
+cd inhere
+
+ls -la 
+
+cat ./"-file07"
+
+6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG

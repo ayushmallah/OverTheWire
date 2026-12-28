@@ -1,0 +1,5 @@
+ssh bandit10@bandit.labs.overthewire.org -p 2220
+
+base64 -d data.txt
+
+pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro

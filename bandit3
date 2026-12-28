@@ -1,0 +1,11 @@
+ssh bandit3@banditlabs.overthewire.org -p 2220
+
+ls
+
+cd inhere
+
+ls -la
+
+cat "./...Hiding-From-You"
+
+xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq

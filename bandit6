@@ -1,0 +1,6 @@
+ssh bandit6@bandit.labs.overthewire.org -p 2220
+
+find /var -type f -user bandit7 (user bandit7 group bandit6 )
+
+
+Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3

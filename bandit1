@@ -1,0 +1,7 @@
+ssh bandit1@bandit.labs.overthewire.org -p 2220
+
+ls -l 
+
+cat ./-
+
+PK8fYLZg2hnHSz83plBL1iEPKdD3QToB

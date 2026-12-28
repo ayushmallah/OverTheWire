@@ -1,3 +1,7 @@
 connect on the terminal using ssh bandit0@bandit.labs.overthewire.org -p 2220 
 
+commands used :- ls
+
+cat readme
+
 bandit0 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR

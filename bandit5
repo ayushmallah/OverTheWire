@@ -1,0 +1,13 @@
+ssh bandit5@bandit.labs.overthewire.org -p 2220
+
+ls 
+
+cd inhere
+
+ls -la maybehere07 (file containing 1033 bytes and non executable)
+
+cd maybehere07
+
+cat ./".file2"
+
+pXa26xhMWaC2SvDotA4r9EgZkulOeSBW

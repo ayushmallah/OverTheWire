@@ -1,1 +1,5 @@
 ssh bandit9@bandit.labs.overthewire.org -p 2220
+
+strings data.txt | grep "=="
+
+B0s2khmbT9u0geKuOoVGW3JZKhndE3BG

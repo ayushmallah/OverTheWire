@@ -1,4 +1,9 @@
 ssh bandit12@bandit.labs.overthewire.org -p 2220
 
+file data.txt 
+
+xxd -r data.txt
+
+
 
 qQYQiHOBPR8zR61qxYqX45quvihF2uzk

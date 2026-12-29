@@ -1,9 +1,70 @@
 ssh bandit12@bandit.labs.overthewire.org -p 2220
 
+mktemp -d
+
+cd /tmp/tmp.TUGWnnasuc
+
+cp /home/bandit12/data.txt /tmp/tmp.TUGWnnasuc
+
 file data.txt 
 
-xxd -r data.txt
+xxd -r data.txt > data
 
+rm data.txt
+
+file data
+
+mv data data.gz
+
+gzip -d data.gz
+
+file data
+
+mv data data.bz2
+
+bzip2 -d data.bz2
+
+file data
+
+mv data data.gz
+
+gzip -d data.gz
+
+file data
+
+mv data data.tar
+
+tar -xf data.tar
+
+rm data.tar
+
+file data5.bin
+
+mv data5.bin data5.tar
+
+tar -xf data5.tar
+
+rm data5.tar
+
+file data6.bin
+
+mv data6.bin data6.bz2
+
+bzip2 -d data6.bz2
+
+file data6
+
+mv data6 data6.tar
+
+file data8.bin
+
+mv data8.bin data8.gz
+
+gzip -d data8.gz
+
+file data8
+
+cat data8
 
 
 qQYQiHOBPR8zR61qxYqX45quvihF2uzk
